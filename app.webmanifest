@@ -1,0 +1,1 @@
+{"name": "Vencedores por Cristo", "short_name": "Vencedores", "start_url": "./", "scope": "./", "display": "standalone", "lang": "pt-BR", "background_color": "#24146b", "theme_color": "#24146b", "icons": [{"src": "icone.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}
